@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #bb86fc;
+}
+
+.game-container {
+    display: flex;
+    align-items: flex-start;
+    border: 3px solid #bb86fc;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #1e1e1e;
+}
+
+#tetris-board {
+    border: 2px solid #373737;
+    background-color: #000;
+}
+
+.side-panel {
+    margin-left: 20px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.side-panel div {
+    background-color: #2a2a2a;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    width: 100%;
+}
+
+.side-panel h2 {
+    margin: 0 0 5px 0;
+    font-size: 1em;
+    color: #bb86fc;
+}
+
+.side-panel p {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#next-piece {
+    background-color: #000;
+    border: 2px solid #373737;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #03dac6;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1cf0de;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #bb86fc;
+    text-align: center;
+    z-index: 100;
+}
+
+#game-over h2 {
+    color: #cf6679;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+#game-over p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
